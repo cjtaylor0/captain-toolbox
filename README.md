@@ -4,7 +4,11 @@
 
 MATLAB toolbox for system identification, time series analysis, forecasting and control.
 
-CAPTAIN was originated by Professor Peter C. Young over 50 years ago. The MATLAB version has been in continuous use by researchers in academia and industry for over 25 years and continues to be developed. It has been available via File Exchange since October 2024. The authors hope that the latest algorithms will allow interested researchers to add to the ever-expanding list of successful applications, which includes the analysis of numerous engineering, environmental, biological, medical and socio-economic processes. Visit our web site to download Guides that fully define the mathematical models with worked examples (http://wp.lancs.ac.uk/captaintoolbox).
+CAPTAIN was originated by Professor Peter C. Young over 50 years ago. The MATLAB version has been in continuous use by researchers in academia and industry for over 25 years and continues to be developed. It has been available via File Exchange since October 2024. The authors hope that the latest algorithms will allow interested researchers to add to the ever-expanding list of successful applications, which includes the analysis of numerous engineering, environmental, biological, medical and socio-economic processes.
+
+Visit our web site to download Guides that fully define the mathematical models with worked examples (http://wp.lancs.ac.uk/captaintoolbox).
+
+Professor Young’s website (http://captaintoolbox.co.uk/Captain_Toolbox.html) is an additional source of information on the Toolbox; the current people that are still working on it; and, importantly for users, information on recent developments and applications, together with associated technical notes that are available as downloads.
 
 Features
 --------
@@ -16,7 +20,7 @@ The toolbox download file includes m-files, p-code, data, documentation and Simu
 
 Authorship
 ----------
-Diego J. Pedregal (UCLM, Ciudad Real, Spain), C. James Taylor (School of Engineering, Lancaster University, UK), Wlodek Tych (LEC, Lancaster University, UK) and Peter C. Young (LEC, Lancaster University, UK). Additional contributors: Paul McKenna and Renata Romanowicz.
+C. James Taylor (School of Engineering, Lancaster University, UK), Peter C. Young (LEC, Lancaster University, UK), Wlodek Tych (LEC, Lancaster University, UK) and Diego J. Pedregal (UCLM, Ciudad Real, Spain). Additional contributors: Paul McKenna and Renata Romanowicz.
 
 Reference
 ---------
