@@ -8,7 +8,7 @@ CAPTAIN was originated by Professor Peter C. Young over 50 years ago. The MATLAB
 
 Visit our web site to download Guides that fully define the mathematical models with worked examples (http://wp.lancs.ac.uk/captaintoolbox).
 
-Professor Young’s website (http://captaintoolbox.co.uk/Captain_Toolbox.html) is an additional source of information on the Toolbox; the current people that are still working on it; and, importantly for users, information on recent developments and applications, together with associated technical notes that are available as downloads.
+Professor Young’s website (http://captaintoolbox.co.uk) is an additional source of information on the Toolbox; the current people that are still working on it; and, importantly for users, information on recent developments and applications, together with associated technical notes that are available as downloads.
 
 Features
 --------
