@@ -12,7 +12,7 @@ Professor Young’s website (http://captaintoolbox.co.uk) is an additional sourc
 
 Features
 --------
-The CAPTAIN Toolbox is useful for system identification, signal extraction, interpolation, backcasting, forecasting, data-based mechanistic modelling and control of a wide range of linear and non-linear stochastic systems. It consists of three modules: TVPMOD for time variable parameter stochastic models, RIVSID for discrete- and continuous-time, multi-input, Transfer Function identification, and TDCONT for multivariable control system design.
+The CAPTAIN Toolbox is useful for the identification, signal extraction, interpolation, backcasting, forecasting, data-based mechanistic modelling, and control of a wide range of linear and non-linear stochastic systems. It consists of three core modules: TVPMOD for time-variable parameter stochastic models, RIVSID for discrete- and continuous-time, multi-input transfer function estimation and identification, and TDCONT for optimal multivariable control system design.
 
 Installation
 ------------
